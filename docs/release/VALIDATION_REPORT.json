@@ -1,0 +1,390 @@
+{
+  "project": "Natal Glyph Studio",
+  "version": "20.0.0",
+  "checks": {
+    "presets_and_scene": {
+      "passed": true,
+      "presets": [
+        {
+          "name": "classic",
+          "passed": true
+        },
+        {
+          "name": "aurora",
+          "passed": true
+        },
+        {
+          "name": "candy",
+          "passed": true
+        },
+        {
+          "name": "ice",
+          "passed": true
+        },
+        {
+          "name": "evergreen",
+          "passed": true
+        },
+        {
+          "name": "cinematic",
+          "passed": true
+        },
+        {
+          "name": "midnight",
+          "passed": true
+        },
+        {
+          "name": "nordic",
+          "passed": true
+        },
+        {
+          "name": "royal",
+          "passed": true
+        },
+        {
+          "name": "ember",
+          "passed": true
+        },
+        {
+          "name": "starlight",
+          "passed": true
+        },
+        {
+          "name": "winter_market",
+          "passed": true
+        },
+        {
+          "name": "codedreams",
+          "passed": true
+        },
+        {
+          "name": "ascii_pure",
+          "passed": true
+        },
+        {
+          "name": "studio_hdri",
+          "passed": true
+        },
+        {
+          "name": "crystal_fractal",
+          "passed": true
+        }
+      ],
+      "glyphs": 18666,
+      "branches": 351,
+      "lights": 280,
+      "ornaments": 54,
+      "snow": 230,
+      "stars": 150,
+      "forest_trees": 46
+    },
+    "hdri_exr": {
+      "passed": true,
+      "header": {
+        "valid": true,
+        "version": 2,
+        "tiled": false,
+        "width": 4096,
+        "height": 2048,
+        "x_min": 0,
+        "y_min": 0,
+        "channels": [
+          "B",
+          "G",
+          "R"
+        ],
+        "channel_types": {
+          "B": "FLOAT",
+          "G": "FLOAT",
+          "R": "FLOAT"
+        },
+        "compression": "PIZ",
+        "compression_id": 4,
+        "pixel_aspect_ratio": 1.0
+      }
+    },
+    "project_layout": {
+      "passed": true,
+      "missing_directories": [],
+      "obsolete_directories": [],
+      "root_batch_files": [
+        "INICIAR.bat",
+        "INICIAR_ESTUDIO.bat"
+      ],
+      "unexpected_root_batch_files": []
+    },
+    "windows_scripts": {
+      "passed": true,
+      "missing_scripts": [],
+      "invalid_script_headers": [],
+      "broken_batch_calls": [],
+      "broken_python_tool_references": [],
+      "broken_menu_targets": [],
+      "script_count": 11
+    },
+    "markdown_links": {
+      "passed": true,
+      "markdown_files_scanned": 25,
+      "broken_links": [],
+      "links_outside_project": []
+    },
+    "pytest": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "....................................                                     [100%]\n============================== warnings summary ===============================\nC:\\Users\\Dell\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\anyio\\pytest_plugin.py:14\n  C:\\Users\\Dell\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\anyio\\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.\n  The CallSpec2 alias will be removed in pytest 10.\n  Update imports to use CallSpec instead.\n  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed\n    from _pytest.python import CallSpec2\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n36 passed, 1 warning in 4.38s\n",
+      "stderr": ""
+    },
+    "js_app": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "js_engine-volumetric": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "js_engine-webgl": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "js_glyph-atlas-2d": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "js_interactions": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "js_recorder": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "js_scene-engine": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "js_schema": {
+      "passed": true,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "javascript": {
+      "passed": true,
+      "checked_files": 8
+    },
+    "web_markup": {
+      "passed": true,
+      "duplicate_ids": [],
+      "missing_local_assets": [],
+      "references_outside_project": [],
+      "missing_javascript_ids": [],
+      "preset_without_card": [],
+      "card_without_preset": [],
+      "html_id_count": 125,
+      "preset_count": 16
+    },
+    "rendered_outputs": {
+      "passed": true,
+      "images": {
+        "poster": {
+          "passed": true,
+          "bytes": 1546136,
+          "dimensions": [
+            1080,
+            1920
+          ]
+        },
+        "poster_v20": {
+          "passed": true,
+          "bytes": 2147641,
+          "dimensions": [
+            1080,
+            1920
+          ]
+        },
+        "storyboard": {
+          "passed": true,
+          "bytes": 1530980,
+          "dimensions": [
+            792,
+            1906
+          ]
+        },
+        "glb_scene": {
+          "passed": true,
+          "path": "showcase/3d/natal-glyph-cinematic-v10.glb",
+          "bytes": 9110208,
+          "magic": "glTF",
+          "glb_version": 2,
+          "total_length_valid": true,
+          "json_chunk": "JSON",
+          "binary_chunk": "BIN\u0000",
+          "mesh_count": 28,
+          "material_count": 21,
+          "node_count": 32,
+          "animation_count": 1,
+          "extensions_used": [
+            "KHR_lights_punctual",
+            "KHR_materials_emissive_strength"
+          ],
+          "generator": "Natal Glyph Studio 20.0.0",
+          "buffer_bytes": 9081008,
+          "mesh_validation": {
+            "validator": "structural-only",
+            "note": "Instale a dependência opcional trimesh para análise geométrica adicional."
+          }
+        },
+        "pointcloud_ply": {
+          "passed": true,
+          "bytes": 808779
+        }
+      },
+      "gallery": [
+        {
+          "name": "classic",
+          "passed": true,
+          "bytes": 845254
+        },
+        {
+          "name": "aurora",
+          "passed": true,
+          "bytes": 874414
+        },
+        {
+          "name": "candy",
+          "passed": true,
+          "bytes": 916056
+        },
+        {
+          "name": "ice",
+          "passed": true,
+          "bytes": 764522
+        },
+        {
+          "name": "evergreen",
+          "passed": true,
+          "bytes": 801577
+        },
+        {
+          "name": "cinematic",
+          "passed": true,
+          "bytes": 863043
+        },
+        {
+          "name": "midnight",
+          "passed": true,
+          "bytes": 461575
+        },
+        {
+          "name": "nordic",
+          "passed": true,
+          "bytes": 415398
+        },
+        {
+          "name": "royal",
+          "passed": true,
+          "bytes": 624408
+        },
+        {
+          "name": "ember",
+          "passed": true,
+          "bytes": 554289
+        },
+        {
+          "name": "starlight",
+          "passed": true,
+          "bytes": 479098
+        },
+        {
+          "name": "winter_market",
+          "passed": true,
+          "bytes": 597932
+        },
+        {
+          "name": "codedreams",
+          "passed": true,
+          "bytes": 1097106
+        },
+        {
+          "name": "ascii_pure",
+          "passed": true,
+          "bytes": 462998
+        },
+        {
+          "name": "studio_hdri",
+          "passed": true,
+          "bytes": 1040329
+        },
+        {
+          "name": "crystal_fractal",
+          "passed": true,
+          "bytes": 555004
+        }
+      ],
+      "video": {
+        "passed": true,
+        "bytes": 1324570,
+        "validator": "iso-bmff-structural",
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280
+      }
+    },
+    "required_files": {
+      "passed": true,
+      "files": [
+        "README.md",
+        "LICENSE",
+        "pyproject.toml",
+        "INICIAR.bat",
+        "web/index.html",
+        "presets/classic.json",
+        "presets/codedreams.json",
+        "docs/dev/ARCHITECTURE.md",
+        "archive/v1.0/scene.py",
+        "docs/research/GUIA_DE_REFERENCIAS_PROJETO_NATALINO.md",
+        "src/natal_glyph/io/gltf.py",
+        "src/natal_glyph/io/hdri.py",
+        "assets/fonts/NatalGlyphMono-Regular.ttf",
+        "assets/hdri/christmas_photo_studio_01_4k.exr",
+        "tools/blender/import_glb_to_blend.py",
+        "scripts/windows/export_3d.bat",
+        "docs/release/FILE_MANIFEST.json",
+        "docs/release/RELEASE_INDEX.json"
+      ]
+    },
+    "file_manifest": {
+      "passed": true,
+      "manifest_entries": 164,
+      "missing_files": [],
+      "changed_files": [],
+      "manifest_note": "O próprio manifesto fica excluído do hash para evitar autorreferência."
+    }
+  },
+  "warnings": [],
+  "environment": {
+    "application": "Natal Glyph Studio",
+    "python": "3.14.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "ffmpeg": "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\ffmpeg.exe",
+    "status": "ok",
+    "numpy": "2.4.6",
+    "pillow": "12.3.0"
+  },
+  "status": "PASS"
+}

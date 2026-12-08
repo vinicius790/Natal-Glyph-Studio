@@ -1,0 +1,825 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 428,
+      "sha256": "7cc49738137dde0e3ce4c33f425d7736dae01c4955ced9dcc66c01b92ae11ff0"
+    },
+    {
+      "path": "archive/v1.0/app.css",
+      "bytes": 7580,
+      "sha256": "dcc9d7cb6c8a18e8e013c4b43aeb15c1aea7a1663129fe2eeeb73ab5b74c2c6c"
+    },
+    {
+      "path": "archive/v1.0/app.js",
+      "bytes": 10811,
+      "sha256": "d690a3dac8022c8594445aa5af54b1fe87b11e5b2ef7cf7854b617b19a5387fa"
+    },
+    {
+      "path": "archive/v1.0/cli.py",
+      "bytes": 2916,
+      "sha256": "ab570cb70fa706ebf5e7980c813a5aab2cbed7b338b22aedf65710c2ada25eab"
+    },
+    {
+      "path": "archive/v1.0/index.html",
+      "bytes": 5639,
+      "sha256": "66741aa37ce0c6b0c6988b25828abc180702faa9b177b634290664c1c3475356"
+    },
+    {
+      "path": "archive/v1.0/natal-glyph-demo.mp4",
+      "bytes": 518979,
+      "sha256": "8b3947084785c797a2de8b9085d87bf86d00d87331e363f310a8a05dd43fe5ac"
+    },
+    {
+      "path": "archive/v1.0/poster.png",
+      "bytes": 671069,
+      "sha256": "2e74ad4bf3de5d3e6b9927cf1c8d8b958b4311e728e4348c916b532fc50dce42"
+    },
+    {
+      "path": "archive/v1.0/renderer.py",
+      "bytes": 17878,
+      "sha256": "4567c5739e0b0d8e88b5faa1fec0637055485bcddfea3dd35ce9d6021e57e7b9"
+    },
+    {
+      "path": "archive/v1.0/scene.py",
+      "bytes": 5663,
+      "sha256": "652b2a9f0f02b4b013f5a127c9e422870fe6f164f953f9ffb2217742fc9731cd"
+    },
+    {
+      "path": "assets/branding/generated/palette-sheet.svg",
+      "bytes": 2587,
+      "sha256": "23bee34bb412e171fe61940b84a5faecb8151dd8e0fa66902ca2bbffb6993c9e"
+    },
+    {
+      "path": "assets/branding/generated/README.md",
+      "bytes": 468,
+      "sha256": "e7de400149eeeb0a28bd4c91b7c67caafa5e92c2104746c1f9b689d0bafc1e57"
+    },
+    {
+      "path": "assets/branding/generated/studio-mark.svg",
+      "bytes": 1003,
+      "sha256": "4b139cc18505f52cdea69fded541807b482214513fc385443ab49461b4aa3fa0"
+    },
+    {
+      "path": "assets/fonts/NatalGlyphMono-Regular.ttf",
+      "bytes": 8956,
+      "sha256": "697cc8177b814ab64417d500b3305add5848191b87919c6f92905f6ab9c2a403"
+    },
+    {
+      "path": "assets/fonts/README.md",
+      "bytes": 1124,
+      "sha256": "a8278e8f9c4f6c2eccbbf3cc802b4dc153d80fed8c67852411f7e192d7e9700e"
+    },
+    {
+      "path": "assets/hdri/christmas_photo_studio_01_4k.exr",
+      "bytes": 22867085,
+      "sha256": "13a3dca623af8ed1720adab33a8a43b567254211ce1cafd5b3cb9df0a536ca64"
+    },
+    {
+      "path": "assets/hdri/README.md",
+      "bytes": 1737,
+      "sha256": "d61605d448506053c8aab819091063fedf9f127a5a62c80f2c2c230891846bba"
+    },
+    {
+      "path": "assets/reference/quadro_referencia_usuario.jpg",
+      "bytes": 29321,
+      "sha256": "fff839e697c13d2491233a4f7ad3e41b3909b768285f6d8006ddf59a146c4352"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 3850,
+      "sha256": "7eac6b160250302e7acd885817eb01cf512e1edb9c199d07cef22e9f23497832"
+    },
+    {
+      "path": "configs/custom/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "configs/README.md",
+      "bytes": 590,
+      "sha256": "c5f1bda64177c6854c1044609e54553aa3a46a3b8ba7f7d7de75c48c5c216c9c"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1817,
+      "sha256": "f3a57ce0d42b4854242df0ff84950f5400abc77b5aada0e9f6d28056745827ca"
+    },
+    {
+      "path": "docs/ARQUITETURA.md",
+      "bytes": 449,
+      "sha256": "e24186c5c73cb72f8d55dc54d25beccbadec7a205c72aed7a90c12e1f5335f56"
+    },
+    {
+      "path": "docs/design/ART_DIRECTION.md",
+      "bytes": 2442,
+      "sha256": "f44f8e9caf7559ab6abbb903ca56145827ccd55f545b433a7952d5596b7a07de"
+    },
+    {
+      "path": "docs/design/MOTION_STORYBOARD.md",
+      "bytes": 1136,
+      "sha256": "25e7d55e64f39c4e84df05a8da21818cbb528215eb6c0db39795555e1f5897e9"
+    },
+    {
+      "path": "docs/dev/ARCHITECTURE.md",
+      "bytes": 2860,
+      "sha256": "f7971df44673e7239a79907c66957caa4403b76fc6771159e5d4f2b2706ee9f5"
+    },
+    {
+      "path": "docs/dev/ORGANIZACAO_DO_PROJETO.md",
+      "bytes": 2528,
+      "sha256": "b8f3f73c9338763b0015250eea15729436093bcedce8dd9aab88cb84e6a9d8a7"
+    },
+    {
+      "path": "docs/dev/PROJECT_AUDIT.md",
+      "bytes": 1293,
+      "sha256": "da1baa66260772747f17533e93040f9115e73e4daec95f68ccffb421181e875a"
+    },
+    {
+      "path": "docs/dev/RENDER_PIPELINE.md",
+      "bytes": 2321,
+      "sha256": "2f449c08259cf305450a61f19ded76fd3cc812d4a4f41d12a5cd75e617eadcde"
+    },
+    {
+      "path": "docs/PLANO_DE_EVOLUCAO.md",
+      "bytes": 1810,
+      "sha256": "ded76fe41ec9b7dc8971b46107064e29f8f7951204afb6f1c6416d3311df900f"
+    },
+    {
+      "path": "docs/REFERENCIAS_E_LICENCAS.md",
+      "bytes": 8168,
+      "sha256": "87fe52d408a8e4f7cd208f4bebfef72033ce6889bda4eb5cff6ba88cfcf0ebcc"
+    },
+    {
+      "path": "docs/release/RELEASE_INDEX.json",
+      "bytes": 2100,
+      "sha256": "00c3bc0a119c7e63a3c9a055be3cde442083a29148f993129d328998ffdb7fad"
+    },
+    {
+      "path": "docs/research/GUIA_DE_REFERENCIAS_PROJETO_NATALINO.md",
+      "bytes": 23064,
+      "sha256": "5b1a2c7f3017affc1d955233bbf8aabced658ab1f390bdd8fcd4c0e3cb3d2c85"
+    },
+    {
+      "path": "docs/research/REFERENCES_AND_RIGHTS.md",
+      "bytes": 960,
+      "sha256": "d5f37e7b6f248a44689ab0829f2fadf2998661ab157a6fdb9f09c07502ea008b"
+    },
+    {
+      "path": "docs/user/CONTROLS.md",
+      "bytes": 1775,
+      "sha256": "3993bf06b0d1362d3cfc8eacc6b9db9f6468d6bee5ef8a93f5c3f6510b1298b7"
+    },
+    {
+      "path": "docs/user/GUIA_DE_RENDER.md",
+      "bytes": 2208,
+      "sha256": "ebb928ec49fbdddbd4d4b28160122ad23453de050d401c1a03ce661936d9d283"
+    },
+    {
+      "path": "docs/user/QUICK_START.md",
+      "bytes": 1443,
+      "sha256": "173c42f3a8f524da2ccea94bc83d080dc9560b209b7f36b64a37c31d1296bd2c"
+    },
+    {
+      "path": "docs/VALIDACAO.md",
+      "bytes": 1328,
+      "sha256": "83c8b5b7dac2245933e3cffb942955f5e31deb359929c4998555e5ebc6083bdd"
+    },
+    {
+      "path": "examples/configurations/cinematic-custom.json",
+      "bytes": 1135,
+      "sha256": "444562bb9fa78b018de4798c0474ce6eb7f02c080d1e58c0a7f5bb79a345ce7f"
+    },
+    {
+      "path": "examples/configurations/codedreams-reel-hud.json",
+      "bytes": 1152,
+      "sha256": "0819137e6d2f29881d75e07bc2056a45a517b9090897c563a9a846204f5cbba6"
+    },
+    {
+      "path": "examples/configurations/custom-winter-scene.json",
+      "bytes": 1135,
+      "sha256": "444562bb9fa78b018de4798c0474ce6eb7f02c080d1e58c0a7f5bb79a345ce7f"
+    },
+    {
+      "path": "examples/configurations/example-default.json",
+      "bytes": 1136,
+      "sha256": "b3b5816236e27a0377a235b5a606f7713ed1dee0f0a2c0b1a60ff42bcfb0b26a"
+    },
+    {
+      "path": "examples/configurations/ice-no-moon.json",
+      "bytes": 1124,
+      "sha256": "273d4cc91b68d18cc1ada7a24d5f7a05b81e755fd2ef1f0ce1e1c0f0d5b405a0"
+    },
+    {
+      "path": "examples/configurations/performance-preview.json",
+      "bytes": 1134,
+      "sha256": "2bae716978d10f88499837d828e9fdd30a8d47c0acfe06a108cc5f330eb93841"
+    },
+    {
+      "path": "examples/configurations/studio-hdri-4k.json",
+      "bytes": 1140,
+      "sha256": "fe0a189b934591de1264c00c60abd9b23c213561a4f82250f123c73d57a0bdb9"
+    },
+    {
+      "path": "INICIAR.bat",
+      "bytes": 1888,
+      "sha256": "52d16610c4b6a5fbee8e2f957d788b0b4833a15467bce81e4a3c38923ef4ff82"
+    },
+    {
+      "path": "INICIAR_ESTUDIO.bat",
+      "bytes": 54,
+      "sha256": "607e337c3b0f7764ebf801a34545b03f77f710c93d59f95a0e9fa4d7d2193480"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1088,
+      "sha256": "6c32cff60e32efea4b321b75d77c2d416dfa090948d44eda6aac20cf452758ed"
+    },
+    {
+      "path": "presets/ascii_pure.json",
+      "bytes": 1144,
+      "sha256": "b8c9e0992161f9ad261ad30d4a649e301d274d430fe6c75839754a344f47b9f0"
+    },
+    {
+      "path": "presets/aurora.json",
+      "bytes": 1138,
+      "sha256": "c4386c75b3c5c8125e72181a0e4a5e91449cf916dc0194e5d9a78e5fa4cbb962"
+    },
+    {
+      "path": "presets/candy.json",
+      "bytes": 1133,
+      "sha256": "e424dcf5406cdd76013673d8ff059cf6ab7c0088255019944cfa5960ec5e0025"
+    },
+    {
+      "path": "presets/cinematic.json",
+      "bytes": 1134,
+      "sha256": "e6c64f7715815f8581612221bb5dd655db03be6ea8c0d1db11294fe624e8e8e0"
+    },
+    {
+      "path": "presets/classic.json",
+      "bytes": 1136,
+      "sha256": "b3b5816236e27a0377a235b5a606f7713ed1dee0f0a2c0b1a60ff42bcfb0b26a"
+    },
+    {
+      "path": "presets/codedreams.json",
+      "bytes": 1154,
+      "sha256": "798953ee1be57ec4e94aee4fd53446513c659229d897e7ee823b24c48cf9fb51"
+    },
+    {
+      "path": "presets/crystal_fractal.json",
+      "bytes": 1144,
+      "sha256": "6294cc5614a8d188c89df49d678a063b983c1f7fcc3b564f775de43ec3319299"
+    },
+    {
+      "path": "presets/ember.json",
+      "bytes": 1145,
+      "sha256": "9ea40c76b9ac83337757883e855f79376589893ee0229573e8f298cec8ddb4f2"
+    },
+    {
+      "path": "presets/evergreen.json",
+      "bytes": 1141,
+      "sha256": "54b1b4d4c0d987f396a769b260fae6eda7bd9924d7357085a58724bea650323d"
+    },
+    {
+      "path": "presets/ice.json",
+      "bytes": 1132,
+      "sha256": "79bb2238043f51716368da60f51e561bc53394b18868a9de966484cf3797be70"
+    },
+    {
+      "path": "presets/midnight.json",
+      "bytes": 1134,
+      "sha256": "07372a3b2a7cf64acc0f872b866bb3c64296eec01ada4a358ec49c5b337b4acd"
+    },
+    {
+      "path": "presets/nordic.json",
+      "bytes": 1142,
+      "sha256": "debe0facfe20f0db676ec1f5e3dcc03106bc17fad2aece62867115a3b34d7b31"
+    },
+    {
+      "path": "presets/royal.json",
+      "bytes": 1141,
+      "sha256": "efb0aeb1e61ecfb466bf09471e0b6a83bc9320e3b9179df7e7af72f8b0bfbf36"
+    },
+    {
+      "path": "presets/starlight.json",
+      "bytes": 1137,
+      "sha256": "ba71b6d6a761aea2654b8a5ce3995751275e64301d83686d6e451a9a18c17a6a"
+    },
+    {
+      "path": "presets/studio_hdri.json",
+      "bytes": 1140,
+      "sha256": "fe0a189b934591de1264c00c60abd9b23c213561a4f82250f123c73d57a0bdb9"
+    },
+    {
+      "path": "presets/winter_market.json",
+      "bytes": 1134,
+      "sha256": "397e4727fe9779e3554e00ae00cdd032e2cfe1276fd63524d2f5116b6506dab2"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1409,
+      "sha256": "9924621da36e13ba25b5439ad936067266bafca3e3b42474a772eb006d93f740"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8003,
+      "sha256": "8d238f0f1b1b480195054ddfe964b845fcfed3d78e1c5df461d4ad2c75c16582"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 143,
+      "sha256": "4adfaa101d5c22a20c7c9b2075316b500738f37df9b5daaf185dba83e0e70d0e"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 89,
+      "sha256": "5340222f374d4c2f5648ca3d15e645b167f5412929ea2c118daa6ac3307d9aae"
+    },
+    {
+      "path": "scripts/windows/build_release.bat",
+      "bytes": 505,
+      "sha256": "0afd903fa7da7b9b1ce5913db71996f9aa2b1c1c75e79963d171e21f813eda60"
+    },
+    {
+      "path": "scripts/windows/export_3d.bat",
+      "bytes": 535,
+      "sha256": "d315c54049995a456d358d82964ddf38a14cd8e7a296c0df925fa82e7c73a2a5"
+    },
+    {
+      "path": "scripts/windows/import_blender.bat",
+      "bytes": 654,
+      "sha256": "caa6fd944511c05e6b5adaf6d08560847de0eaae810b8ad19367079bed39863f"
+    },
+    {
+      "path": "scripts/windows/open_studio.bat",
+      "bytes": 518,
+      "sha256": "290cc8ae4db9c3bfbe7c51275498c3821aeb5720482ef7205c80d88ab636995e"
+    },
+    {
+      "path": "scripts/windows/render_poster.bat",
+      "bytes": 530,
+      "sha256": "224d2fead16b7d3f5748e8f09164427ae42607110ece9adbecc4afb130e163d4"
+    },
+    {
+      "path": "scripts/windows/render_storyboard.bat",
+      "bytes": 541,
+      "sha256": "a31e8a07492b06178f21b8a718972344b10591c65fd7a368e5bd17e2b9cc7d22"
+    },
+    {
+      "path": "scripts/windows/render_video.bat",
+      "bytes": 734,
+      "sha256": "25095a736a7d5faa5698afd4f2a4cf29496e5afd3a34be925770ac89a90c9243"
+    },
+    {
+      "path": "scripts/windows/run_tests.bat",
+      "bytes": 448,
+      "sha256": "e06aadffed941d8192c76fdbaa0805ba3a6428e38c8b5c767e2cc8678e89baf1"
+    },
+    {
+      "path": "scripts/windows/setup_environment.bat",
+      "bytes": 1019,
+      "sha256": "9b0bb5ca7bbb174d735319845f4dc4cb416a653ead4136727d0f3868e5f84530"
+    },
+    {
+      "path": "scripts/windows/terminal_live.bat",
+      "bytes": 420,
+      "sha256": "1cd606efdfe17d5e73813089e44e8d3545572974bededa3e4632544cbb7053a2"
+    },
+    {
+      "path": "scripts/windows/validate_project.bat",
+      "bytes": 533,
+      "sha256": "e7fcf56440d7124a07683fa02f24994ededd8114ab47573805016e25edda37a9"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 834,
+      "sha256": "8187019599e2d6a67c3267b2919713fa04b68ee3571ce5a3fbb3daac8408384e"
+    },
+    {
+      "path": "showcase/3d/natal-glyph-cinematic-v10.glb",
+      "bytes": 9110208,
+      "sha256": "53354d7cb9ed9298fce345248c2b90cce98e1b790000f8e501b169994b18b305"
+    },
+    {
+      "path": "showcase/3d/natal-glyph-codedreams-v20.glb",
+      "bytes": 22829148,
+      "sha256": "fb49eaea12fadaf42e11838195cb9c48fcd005655e9a434d50a59ae12c93cefd"
+    },
+    {
+      "path": "showcase/gallery/ascii_pure.png",
+      "bytes": 462998,
+      "sha256": "f8cc01e6058b61c0f3c121459a28c817eddc8fe51ec022c3b7c6976f9fd82296"
+    },
+    {
+      "path": "showcase/gallery/aurora.png",
+      "bytes": 874414,
+      "sha256": "c468c9c3438ce334c49eb64c811c2cc88e30f6997c3ec14287823300ac9ddbad"
+    },
+    {
+      "path": "showcase/gallery/candy.png",
+      "bytes": 916056,
+      "sha256": "1c15ddc6591796ab8aa41054005d3efb594848cd52cb6660f819ea1e8bb431f4"
+    },
+    {
+      "path": "showcase/gallery/cinematic.png",
+      "bytes": 863043,
+      "sha256": "c74ca04a2ef7f88c559cb4147268c954f65559d3437e28e0ce50fe58ae3a5943"
+    },
+    {
+      "path": "showcase/gallery/classic.png",
+      "bytes": 845254,
+      "sha256": "dc16b2d7f1bf11e52127ca820a3d903b254eb016494c378b78ddde93d08fbf1e"
+    },
+    {
+      "path": "showcase/gallery/codedreams.png",
+      "bytes": 1097106,
+      "sha256": "91265fbf4275228ca035ac261a2f4ce5337609b6a0c7f1f1b12658934f3f3d38"
+    },
+    {
+      "path": "showcase/gallery/crystal_fractal.png",
+      "bytes": 555004,
+      "sha256": "70b084b6223593821a9071a1bd0552b62a02eba904c17636b7f3ac08a019de4e"
+    },
+    {
+      "path": "showcase/gallery/ember.png",
+      "bytes": 554289,
+      "sha256": "0277e1a8dd8865038d93ba6b9601c8a0927cc992a1a71fec9ae65896e49b7ce8"
+    },
+    {
+      "path": "showcase/gallery/evergreen.png",
+      "bytes": 801577,
+      "sha256": "16180f37e045aa69cebdef60221f70ab37ffff349d282e456a74b42af807c82f"
+    },
+    {
+      "path": "showcase/gallery/ice.png",
+      "bytes": 764522,
+      "sha256": "b495e756e02a5c9f78fe40bdd483d804148951a1915524ae68e73836de015b7e"
+    },
+    {
+      "path": "showcase/gallery/midnight.png",
+      "bytes": 461575,
+      "sha256": "b8224247068222030bb4ea22dce6010ad9fdb02a4cd0d73f45bb327c0f71e00c"
+    },
+    {
+      "path": "showcase/gallery/nordic.png",
+      "bytes": 415398,
+      "sha256": "ce454f60a9de7733ef7e343623d5a9cabc4c9195ff7459be8e7ad153e13e89c6"
+    },
+    {
+      "path": "showcase/gallery/royal.png",
+      "bytes": 624408,
+      "sha256": "77d7600e6b9e91ec0835c904ee9e3d0b9c0816c862451cdc2af7bb493b327cc3"
+    },
+    {
+      "path": "showcase/gallery/starlight.png",
+      "bytes": 479098,
+      "sha256": "6e18af89701e8b255844d478eecbc4d2d0bbbffde357aa35bd778d0963ac8374"
+    },
+    {
+      "path": "showcase/gallery/storyboard-cinematic.png",
+      "bytes": 2657403,
+      "sha256": "a139c174db4bd8ca4eb0e04681fb45080b0fbcce5a7a5ca741bb77552ea897de"
+    },
+    {
+      "path": "showcase/gallery/storyboard-classic.png",
+      "bytes": 1530980,
+      "sha256": "3b610866c5c8511570fefb75fe410b26558480dee40f726e42d47617210c9ee3"
+    },
+    {
+      "path": "showcase/gallery/storyboard-codedreams.png",
+      "bytes": 2769209,
+      "sha256": "033701d0aa04e00bc601e364ee3c84b3271c9a347e2067b332c978fa3a25b93c"
+    },
+    {
+      "path": "showcase/gallery/studio_hdri.png",
+      "bytes": 1040329,
+      "sha256": "d7febee2854304b4c261cddd0d2ef638d303f3b80ce4fdc8a1dfa744bd856ddc"
+    },
+    {
+      "path": "showcase/gallery/winter_market.png",
+      "bytes": 597932,
+      "sha256": "fac7b65ec02a2530f853693be7034ca59d5b910010677554382f9cb280b5e34f"
+    },
+    {
+      "path": "showcase/images/poster-cinematic-v10.png",
+      "bytes": 1578957,
+      "sha256": "f6f65a7c4f3db2be8c963ce400f928c3c8af0f23530528c19e0a6d008c528e62"
+    },
+    {
+      "path": "showcase/images/poster-classic-v10.png",
+      "bytes": 1546136,
+      "sha256": "699f9e33a8fcf546954710565df3a629213efdba8ebd1cc9204b5ad3efba3ce8"
+    },
+    {
+      "path": "showcase/images/poster-codedreams-v20.png",
+      "bytes": 2147641,
+      "sha256": "cbe569e9b4bec2e24bbe78b4b8b472713fffa9450b39e92e86a412cf8f4482b0"
+    },
+    {
+      "path": "showcase/pointclouds/scene-cinematic-v10.ply",
+      "bytes": 836465,
+      "sha256": "48cd714aa48ebd5fb14e0a21ef3ac369d83df3a568cbae91fdc938c1d7bd5dd9"
+    },
+    {
+      "path": "showcase/pointclouds/scene-classic.ply",
+      "bytes": 808779,
+      "sha256": "a13b64ae538bee200dfd6b7a96c4f82673399f1bd4523cd01bddd56bae177e6e"
+    },
+    {
+      "path": "showcase/videos/natal-glyph-codedreams-v20-preview.mp4",
+      "bytes": 14439755,
+      "sha256": "377075016a99b369650d25117b3804c3880546d28ad306b04a384dd69b380fe4"
+    },
+    {
+      "path": "showcase/videos/natal-glyph-studio-v10-preview.mp4",
+      "bytes": 1324570,
+      "sha256": "43b8c5c46bde5505e70baf02a71233026fb42b070c2121b8aa034bfebfaaf57d"
+    },
+    {
+      "path": "src/natal_glyph/__init__.py",
+      "bytes": 317,
+      "sha256": "c3322e6c8e5a20272961d7c2dc5890f41d0d6ab6087fb8cc030d2c49b051051d"
+    },
+    {
+      "path": "src/natal_glyph/__main__.py",
+      "bytes": 47,
+      "sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4"
+    },
+    {
+      "path": "src/natal_glyph/cli.py",
+      "bytes": 12407,
+      "sha256": "db1b5c89d38ddcaef6bd39ba00be1ee07e39e4cfb8d779e9661ac7f8344b8fb1"
+    },
+    {
+      "path": "src/natal_glyph/core/__init__.py",
+      "bytes": 671,
+      "sha256": "c1d3170f843805e4f98e10894e67576a6b4ce6fd9014d559497f706d9da6a1e0"
+    },
+    {
+      "path": "src/natal_glyph/core/easing.py",
+      "bytes": 3288,
+      "sha256": "d737495a1f3e590d8ea84d0311e9ccac2526b25a37838dffdc5d8a39f64fe457"
+    },
+    {
+      "path": "src/natal_glyph/core/palette.py",
+      "bytes": 4607,
+      "sha256": "810add074069747a097bcaf9e671b6cae3491880ca65ab0e4c46f5c6684825ae"
+    },
+    {
+      "path": "src/natal_glyph/core/rng.py",
+      "bytes": 1301,
+      "sha256": "576528dcbecb3f19bb449e150fb678f1c23c39f0625910029e13b404bc85ba12"
+    },
+    {
+      "path": "src/natal_glyph/core/settings.py",
+      "bytes": 15131,
+      "sha256": "aab0443d61dfb112eed520884813293efe2d63ccc1424dc293596d1141a7315a"
+    },
+    {
+      "path": "src/natal_glyph/engine/__init__.py",
+      "bytes": 825,
+      "sha256": "d7af212bd93014850413c6948d979902b4e8033a7e2d8dd671640d3e7d783a42"
+    },
+    {
+      "path": "src/natal_glyph/engine/atlas.py",
+      "bytes": 4079,
+      "sha256": "ebddbaf43172151b06139e038adadbd6cb6c70d6f7e2e3253deb9f4a5d7ccaf9"
+    },
+    {
+      "path": "src/natal_glyph/engine/camera.py",
+      "bytes": 3223,
+      "sha256": "0e89d927888b47a43fd5efcb5ab13005da5f77f819c56431c36d8f6c5d4642f6"
+    },
+    {
+      "path": "src/natal_glyph/engine/compositor_25d.py",
+      "bytes": 25252,
+      "sha256": "5527186ce605b5e186e9faa3625c6f249cf166805e89d9095dbedd218a37d37d"
+    },
+    {
+      "path": "src/natal_glyph/engine/compositor_3d.py",
+      "bytes": 18780,
+      "sha256": "47a2853ca20519f270b8bb0744372fdaabeb0bdd7589bcc3c56304874977030e"
+    },
+    {
+      "path": "src/natal_glyph/engine/hud_reel.py",
+      "bytes": 5974,
+      "sha256": "3d6972ceb3810c8845bfc53ba4a70ea9990a5846a93b7508603cbecf25ff5d9f"
+    },
+    {
+      "path": "src/natal_glyph/engine/lighting.py",
+      "bytes": 4799,
+      "sha256": "93a702ae541617637f6ed83be9b0eb877dd2c9e3aca8b71f276132c95092c0cd"
+    },
+    {
+      "path": "src/natal_glyph/engine/terminal_ansi.py",
+      "bytes": 5493,
+      "sha256": "de224f2bf1baeb1b7399ca50a280b5392be7d851e8a13ab96313fe932eb29d3f"
+    },
+    {
+      "path": "src/natal_glyph/io/__init__.py",
+      "bytes": 563,
+      "sha256": "768c92fe92758b41d953d1fe1bd5bf2ce2ae5d7c39580af5dd86d901b016d42e"
+    },
+    {
+      "path": "src/natal_glyph/io/gltf.py",
+      "bytes": 39970,
+      "sha256": "fc57a6e189fcca72c7368e2177f542700fd0d00dda4feb0c5b1e1cff271b8b39"
+    },
+    {
+      "path": "src/natal_glyph/io/hdri.py",
+      "bytes": 13867,
+      "sha256": "5b5609db54d788a142de4c4bbd270ac610e80fb8144d0662855824ace1e898ee"
+    },
+    {
+      "path": "src/natal_glyph/io/manifest.py",
+      "bytes": 2680,
+      "sha256": "aa330e8b854d4a79d00e93c67fbdf277d60276c95f4784a855e41cd432fa8700"
+    },
+    {
+      "path": "src/natal_glyph/io/pointcloud.py",
+      "bytes": 12701,
+      "sha256": "b128def4a9f026a8287489e939f1bbc11be0a6c1e2dc9aec4ba26b5b5361575c"
+    },
+    {
+      "path": "src/natal_glyph/procedural/__init__.py",
+      "bytes": 588,
+      "sha256": "9e2f44c354cf6cdb588dd9a8ff3de1b4192a45b5b1b17bcde8bdcad7de4fba67"
+    },
+    {
+      "path": "src/natal_glyph/procedural/crystals.py",
+      "bytes": 8154,
+      "sha256": "fb02f64862dfa30500b28d899d6552fb50cbe02da4204892cb2b5605bbef3319"
+    },
+    {
+      "path": "src/natal_glyph/procedural/decorations.py",
+      "bytes": 17665,
+      "sha256": "10d14e93cd1a33fc90351838cf33ff3672c487fc20a6313f2c31f00d485e2b0e"
+    },
+    {
+      "path": "src/natal_glyph/procedural/environment.py",
+      "bytes": 13440,
+      "sha256": "7b9d40f25319afee2fdaac058aceb98ef36719c76ca337d578dd2239b354c666"
+    },
+    {
+      "path": "src/natal_glyph/procedural/image_to_glyph.py",
+      "bytes": 7666,
+      "sha256": "bbadbe93b19625b00077c328df58952107e0096897032cf9b54dde97aa838440"
+    },
+    {
+      "path": "src/natal_glyph/procedural/props.py",
+      "bytes": 19535,
+      "sha256": "7409fc435d1757b731c1b8bc27c017f0f02b6e143839783b16a2e0c5e9762469"
+    },
+    {
+      "path": "src/natal_glyph/procedural/tree_botany.py",
+      "bytes": 12790,
+      "sha256": "7aeb50ea5401168c9f917da8a4855344720c9ed8a8d4a62e8b1d51c39aa0166d"
+    },
+    {
+      "path": "src/natal_glyph/render/__init__.py",
+      "bytes": 219,
+      "sha256": "bf870211857bf81471a953e4e874218ee90c397f5f9d1b6401d7123ab3f4c5b7"
+    },
+    {
+      "path": "src/natal_glyph/render/parallel.py",
+      "bytes": 1473,
+      "sha256": "7b2a0b240f1541be787fdec8b9b1b031e0227a549bda24d98f18dc39b05f1335"
+    },
+    {
+      "path": "src/natal_glyph/render/renderer.py",
+      "bytes": 9065,
+      "sha256": "6c9e38656f2777f95e80c52d3acfc2de0d1a8a95ec9ca54098ae55777aa3ae30"
+    },
+    {
+      "path": "src/natal_glyph/renderer.py",
+      "bytes": 138,
+      "sha256": "2372b914fa34032a2d3e04011a53d1ce782540eb5b6f4a9b1c2d3e27f2bd4643"
+    },
+    {
+      "path": "src/natal_glyph/scene.py",
+      "bytes": 11022,
+      "sha256": "424ad9853b21d57b29bce66841607f049b62a7a6e2c47f6c3bd19019121aa7d0"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "bytes": 4003,
+      "sha256": "a94555df531a6ddc99bde7cec1653a510ffd83fd777eb9fc64dc1340b56b62e8"
+    },
+    {
+      "path": "tests/test_gltf_export.py",
+      "bytes": 2453,
+      "sha256": "6722e686ca0d72dca36c2b255493fe6ad489d163d5d1bc88f89d185d431b92d9"
+    },
+    {
+      "path": "tests/test_renderer.py",
+      "bytes": 1037,
+      "sha256": "9c25aeaf4aa091e4eeb66ce1f67987d6a32d6d9800f2784e79b730de300e8194"
+    },
+    {
+      "path": "tests/test_renderer_v2.py",
+      "bytes": 928,
+      "sha256": "e61ca994c690dd861be3c5466ff4690e09b4ab92d3765b3d112424a391cd9e82"
+    },
+    {
+      "path": "tests/test_scene.py",
+      "bytes": 904,
+      "sha256": "dabe055bc55afa6562ebc8817a68e063566c97504fc846d39a04cfc1cb43d27a"
+    },
+    {
+      "path": "tests/test_settings.py",
+      "bytes": 1909,
+      "sha256": "5be71bb26dfc106bfe56c7f94ce58f3cb6f7e035dc69b86c5b8406c57e110121"
+    },
+    {
+      "path": "tests/test_v20_suite.py",
+      "bytes": 6326,
+      "sha256": "7eb49aa4870fcccef3c6fb4501593b444c01605af47a85e73810135d38580461"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 3418,
+      "sha256": "9eb0a854e4e757e2392b3f8c98059b3f252c28610e9c62f261799dd0dbe4a855"
+    },
+    {
+      "path": "tools/blender/import_glb_to_blend.py",
+      "bytes": 7653,
+      "sha256": "8613c6ef50b3cff3a0499fce6b28f6f8ae3f996eca5ea85b78ce64a5c43ae5ce"
+    },
+    {
+      "path": "tools/quality/validate_project.py",
+      "bytes": 23044,
+      "sha256": "4b505ebbc77f76f43186f7b3a21103c31dd74499b4829001aa0b1f12746e9e36"
+    },
+    {
+      "path": "tools/release/build_release.py",
+      "bytes": 6195,
+      "sha256": "d89da32235730818e2a1016e3007d5dad4ce52a575ca269631d43a66f5c16fb1"
+    },
+    {
+      "path": "tools/render/render_gallery.py",
+      "bytes": 1731,
+      "sha256": "b88dc27236cf4ed951dc5f36eb8d7fd8990fe727bc155d79bff851cd4466c79a"
+    },
+    {
+      "path": "tools/studio/run_studio.py",
+      "bytes": 6918,
+      "sha256": "5e9d7034b1ce255bb10004e245ceb278160eb36d2400342fd71f5bf0dda0cc2a"
+    },
+    {
+      "path": "web/css/hud.css",
+      "bytes": 4259,
+      "sha256": "67a5fb272489a0f8a5e0f9294d6ad0db0b1a270d7537c1564b52f5068793fd55"
+    },
+    {
+      "path": "web/css/studio.css",
+      "bytes": 16397,
+      "sha256": "ed7f7c0d07138056edc12d76496d0e9d4377f37c7d124b89a26db2a312829cda"
+    },
+    {
+      "path": "web/index.html",
+      "bytes": 25722,
+      "sha256": "75a7ecf493acceee066fc184731cc423e287ed42ead9d936b80384f4e02f5c50"
+    },
+    {
+      "path": "web/js/app.js",
+      "bytes": 25910,
+      "sha256": "4d11ae684ae0a8fd1ce1edebfb426194942e01ae4f7e4bd7c4868b03874f3a92"
+    },
+    {
+      "path": "web/js/engine-volumetric.js",
+      "bytes": 36462,
+      "sha256": "0f5d7b4771002ae52e04549c09e53a6cac497c89a89c80d3719373ef08e5c926"
+    },
+    {
+      "path": "web/js/engine-webgl.js",
+      "bytes": 26562,
+      "sha256": "8473c777fb07a552c08db346fba0086507d1e0e694f560ed707a8efb0bec6e07"
+    },
+    {
+      "path": "web/js/glyph-atlas-2d.js",
+      "bytes": 2430,
+      "sha256": "b2f6326b0526c710c0da54be4dccbde2dc4a05dc2080fae1df5beb1f0a934292"
+    },
+    {
+      "path": "web/js/interactions.js",
+      "bytes": 5501,
+      "sha256": "0f91ee636c730989da01a4a475c24276a2286215d6a58f358c0cfe099dd8013d"
+    },
+    {
+      "path": "web/js/recorder.js",
+      "bytes": 6584,
+      "sha256": "ef8d4e3c5557da38afe4d16b6384d6355852a6b452b7b811d780da3977d21a3a"
+    },
+    {
+      "path": "web/js/scene-engine.js",
+      "bytes": 22925,
+      "sha256": "ce1e72c8ef30fd88ab78b1a4aaa8a0581fa12d90abf0aae7d5804ef9166220ea"
+    },
+    {
+      "path": "web/js/schema.js",
+      "bytes": 16650,
+      "sha256": "3598d926a8469c2736a38f5cce8035ffce8af05066789daf1d183151f89d5de3"
+    }
+  ],
+  "file_count": 164
+}

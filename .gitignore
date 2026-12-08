@@ -1,0 +1,30 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Editors / operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Generated work; curated deliverables belong in showcase/
+*.log
+*.tmp
+*.bak
+*.blend1
+*.blend2
+*.autosave
+
+# Personal configuration files; do not ship user-specific JSON in a release.
+configs/custom/*.json
+!configs/custom/.gitkeep

@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "natal-glyph-studio"
+version = "20.0.0"
+description = "Estúdio profissional 3D volumétrico de arte natalina procedural em microglifos, partículas, shaders, HDRI IBL e glTF/GLB."
+readme = "README.md"
+requires-python = ">=3.10,<3.15"
+license = {file = "LICENSE"}
+authors = [{name = "Natal Glyph Studio Contributors"}]
+keywords = ["procedural-art", "christmas", "generative-art", "pillow", "numpy", "animation", "glyph-art", "gltf", "glb", "blender", "webgl", "hdri"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = ["numpy>=1.24,<3", "Pillow>=10.0,<13"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.6,<1"]
+qa = ["trimesh>=4,<5"]
+
+[project.scripts]
+natal-glyph = "natal_glyph.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E741"]

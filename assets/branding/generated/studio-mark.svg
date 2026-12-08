@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Natal Glyph Studio mark</title><desc id="desc">Original winter star and fir emblem.</desc>
+  <defs><radialGradient id="g"><stop stop-color="#fff0ba"/><stop offset="1" stop-color="#c69c50"/></radialGradient></defs>
+  <circle cx="128" cy="128" r="116" fill="#091426" stroke="#c9ad70" stroke-opacity=".55" stroke-width="3"/>
+  <g fill="none" stroke="#d9c38e" stroke-opacity=".55" stroke-width="2"><circle cx="128" cy="128" r="92"/><circle cx="128" cy="128" r="76"/></g>
+  <path d="M128 31 143 88 197 66 164 112 225 128 164 144 197 190 143 168 128 225 113 168 59 190 92 144 31 128 92 112 59 66 113 88Z" fill="url(#g)"/>
+  <path d="M128 71 101 116h17l-27 34h25l-18 30h60l-18-30h25l-27-34h17Z" fill="#1e6842" stroke="#9fcb9f" stroke-width="2"/>
+  <path d="M128 178v23" stroke="#d6ba7a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="8" fill="#fff8df"/>
+</svg>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d20">
+  <meta name="description" content="Natal Glyph Studio — uma experiência natalina procedural em arte de glifos, partículas, luz e neve.">
+  <title>Natal Glyph Studio</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Natal Glyph Studio início">
+        <span class="brand-mark">✳</span>
+        <span><strong>NATAL GLYPH</strong><small>PROCEDURAL ART STUDIO</small></span>
+      </a>
+      <div class="top-meta"><span class="live-dot"></span> EXPERIÊNCIA INTERATIVA <span class="version">V1.0</span></div>
+    </header>
+
+    <main id="top">
+      <section class="intro">
+        <div class="eyebrow">WINTER / GENERATIVE / 2026</div>
+        <h1>Uma floresta de luz.<br><em>Um Natal em movimento.</em></h1>
+        <p>Uma árvore construída por milhares de pequenos glifos, com luzes em espiral, enfeites dourados, neve e uma atmosfera de inverno.</p>
+      </section>
+
+      <section class="workspace" aria-label="Estúdio interativo">
+        <div class="stage-column">
+          <div class="stage-head"><span><i></i> LIVE CANVAS</span><span id="render-status">RENDERIZAÇÃO ATIVA</span></div>
+          <div class="stage-frame">
+            <canvas id="scene" width="720" height="1280" aria-label="Árvore de Natal procedural animada"></canvas>
+            <div class="stage-overlay"><span>01 / 01</span><span>9:16 · GLYPH RENDER</span></div>
+          </div>
+          <div class="stage-caption"><span>SCENE PREVIEW</span><span id="timecode">00:00.0</span></div>
+        </div>
+
+        <aside class="control-panel">
+          <div class="panel-heading"><div><span class="eyebrow">CONTROL ROOM</span><h2>Composição</h2></div><span class="panel-spark">✦</span></div>
+          <div class="control-group">
+            <div class="control-title"><label for="density">Densidade de glifos</label><output id="density-value">72%</output></div>
+            <input id="density" type="range" min="30" max="100" value="72">
+            <div class="range-labels"><span>ORGÂNICO</span><span>ULTRA DETAIL</span></div>
+          </div>
+          <div class="control-group">
+            <div class="control-title"><label for="speed">Velocidade da cena</label><output id="speed-value">1.0×</output></div>
+            <input id="speed" type="range" min="25" max="200" value="100">
+            <div class="range-labels"><span>SLOW</span><span>HYPER</span></div>
+          </div>
+          <div class="control-group">
+            <div class="control-title"><label for="glow">Intensidade luminosa</label><output id="glow-value">80%</output></div>
+            <input id="glow" type="range" min="0" max="140" value="80">
+            <div class="range-labels"><span>SUBTIL</span><span>RADIANTE</span></div>
+          </div>
+          <div class="toggle-list">
+            <label class="toggle-row"><span><b>Neve em movimento</b><small>Flocos em diferentes profundidades</small></span><input id="snow-toggle" type="checkbox" checked><i></i></label>
+            <label class="toggle-row"><span><b>Enfeites natalinos</b><small>Bolas, estrela e presentes</small></span><input id="ornament-toggle" type="checkbox" checked><i></i></label>
+            <label class="toggle-row"><span><b>Cordão luminoso</b><small>Acendimento em espiral</small></span><input id="lights-toggle" type="checkbox" checked><i></i></label>
+          </div>
+          <div class="button-stack">
+            <button id="play-button" class="btn btn-primary"><span id="play-icon">Ⅱ</span><span id="play-label">Pausar animação</span></button>
+            <button id="restart-button" class="btn btn-ghost">↺ <span>Reiniciar composição</span></button>
+          </div>
+          <div class="export-block">
+            <div class="export-title">EXPORTAR CRIAÇÃO <span>↗</span></div>
+            <button id="png-button" class="export-button"><span>↓</span><span><b>Imagem PNG</b><small>Quadro em resolução 720 × 1280</small></span></button>
+            <button id="record-button" class="export-button"><span>◉</span><span><b>Gravar animação</b><small id="record-hint">Vídeo WebM pelo navegador</small></span></button>
+            <p class="export-note">A gravação inicia a partir do estado atual da animação. O navegador pode pedir permissão para gravar.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="details-grid">
+        <article class="detail-card"><span class="detail-icon">✳</span><div><span class="eyebrow">01 — FORM</span><h3>Geometria procedural</h3><p>Camadas orgânicas de galhos e milhares de caracteres distribuídos em volume com perspectiva.</p></div></article>
+        <article class="detail-card"><span class="detail-icon">✧</span><div><span class="eyebrow">02 — LIGHT</span><h3>Luz em espiral</h3><p>Pequenos pontos quentes, brilhos suaves e ornamentos com reflexos dourados e vermelhos.</p></div></article>
+        <article class="detail-card"><span class="detail-icon">❄</span><div><span class="eyebrow">03 — ATMOSPHERE</span><h3>Inverno profundo</h3><p>Pinheiros em silhueta, céu noturno, lua, neve em camadas e chão azulado.</p></div></article>
+      </section>
+    </main>
+    <footer><span>NATAL GLYPH STUDIO <b>·</b> ORIGINAL PROCEDURAL IMPLEMENTATION</span><span>MADE FOR THE MAGIC OF WINTER <strong>✦</strong></span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

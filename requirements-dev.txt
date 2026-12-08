@@ -1,0 +1,4 @@
+# Development and validation tools. Install after requirements.txt or use: pip install -e ".[dev,qa]"
+pytest>=8,<10
+ruff>=0.6,<1
+trimesh>=4,<5

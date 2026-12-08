@@ -1,0 +1,48 @@
+{
+  "project": "Natal Glyph Studio",
+  "version": "20.0.0",
+  "release": "20.0.0-volumetric-suite",
+  "art_directions": [
+    "classic", "aurora", "candy", "ice", "evergreen", "cinematic",
+    "midnight", "nordic", "royal", "ember", "starlight", "winter_market",
+    "codedreams", "ascii_pure", "studio_hdri", "crystal_fractal"
+  ],
+  "render_engines": [
+    "python_volumetric_3d_numpy_atlas",
+    "python_classic_25d_pillow",
+    "python_terminal_ansi_truecolor",
+    "web_volumetric_3d_canvas",
+    "web_webgl2_gpu_shaders",
+    "web_classic_25d"
+  ],
+  "exports": {
+    "poster_classic": "showcase/images/poster-classic-v10.png",
+    "poster_cinematic": "showcase/images/poster-cinematic-v10.png",
+    "poster_codedreams_v20": "showcase/images/poster-codedreams-v20.png",
+    "video_preview": "showcase/videos/natal-glyph-studio-v10-preview.mp4",
+    "glb_scene": "showcase/3d/natal-glyph-cinematic-v10.glb",
+    "pointcloud_classic": "showcase/pointclouds/scene-classic.ply",
+    "pointcloud_cinematic": "showcase/pointclouds/scene-cinematic-v10.ply",
+    "storyboard_classic": "showcase/gallery/storyboard-classic.png",
+    "storyboard_cinematic": "showcase/gallery/storyboard-cinematic.png",
+    "storyboard_codedreams": "showcase/gallery/storyboard-codedreams.png"
+  },
+  "bundled_assets": {
+    "monospace_font": "assets/fonts/NatalGlyphMono-Regular.ttf",
+    "hdri_4k_exr": "assets/hdri/christmas_photo_studio_01_4k.exr"
+  },
+  "generated_work_directory": "build/output/",
+  "documentation": {
+    "quick_start": "docs/user/QUICK_START.md",
+    "render_guide": "docs/user/GUIA_DE_RENDER.md",
+    "architecture": "docs/dev/ARCHITECTURE.md",
+    "repository_layout": "docs/dev/ORGANIZACAO_DO_PROJETO.md",
+    "validation": "docs/release/VALIDATION_REPORT.json",
+    "sha256_manifest": "docs/release/FILE_MANIFEST.json"
+  },
+  "gltf_features": [
+    "indexed_triangle_meshes", "normals", "vertex_colors", "PBR_materials",
+    "perspective_camera", "KHR_lights_punctual", "KHR_materials_emissive_strength",
+    "animated_star_topper", "koch_crystal_geometry", "snowman_and_rotated_gifts"
+  ]
+}

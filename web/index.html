@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070d19">
+  <meta name="description" content="Natal Glyph Studio 20.0 — laboratório criativo 3D volumétrico, WebGL2 GPU e arte procedural natalina de glifos.">
+  <title>Natal Glyph Studio 20.0 — Volumetric 3D Glyph Lab</title>
+  <link rel="stylesheet" href="css/studio.css">
+  <link rel="stylesheet" href="css/hud.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Natal Glyph Studio">
+      <span class="brand-symbol">✳</span>
+      <span class="brand-copy"><strong>NATAL GLYPH</strong><small>VOLUMETRIC 3D LAB <i>20.0</i></small></span>
+    </a>
+    <nav class="top-nav" aria-label="Navegação principal"><a class="active" href="#studio">Estúdio 3D</a><a href="#workflow">Exportação &amp; API</a><a href="#about">Arquitetura</a></nav>
+    <div class="top-actions">
+      <span class="api-badge" id="api-status-badge" title="Estado da ponte Python local"><i></i> <span id="api-status-text">STATIC / OFFLINE</span></span>
+      <span class="system-state"><i></i> ENGINE v20</span>
+      <button class="icon-button" id="help-button" title="Atalhos e ajuda" aria-label="Ajuda">?</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span></span> GENERATIVE WINTER / EDITION 20.0</div>
+        <h1>Esculpa a luz em 3D.<br><em>Glifos volumétricos em órbita viva.</em></h1>
+        <p>Motor 3D botânico e WebGL2 GPU nativo sem dependências externas: dezenas de milhares de agulhas tipográficas, ornamentos esféricos com glint, cristais fractais de Koch, telemetria em tempo real e paridade 1:1 com o pipeline Python/GLB.</p>
+        <div class="hero-tags"><span>VOLUMETRIC 3D ENGINE</span><span>WEBGL2 GPU BLOOM</span><span>KOCH FRACTAL CRYSTALS</span><span>PYTHON / GLB BRIDGE</span></div>
+      </div>
+      <div class="hero-mark" aria-hidden="true"><div class="halo"></div><span>✳</span><small>v20.0 · 2026</small></div>
+    </section>
+
+    <section class="studio-layout" id="studio" aria-label="Estúdio de criação">
+      <div class="workspace-main">
+        <div class="stage-toolbar">
+          <div class="stage-title"><span class="live-indicator"></span><div><strong>3D VIEWPORT / INTERACTIVE ORBIT</strong><small id="render-status">LIVE RENDER · DRAG TO ORBIT · SCROLL TO ZOOM</small></div></div>
+          <div class="stage-tools">
+            <label class="compact-select"><span>ENGINE</span><select id="render-mode"><option value="volumetric_3d">VOLUMETRIC 3D</option><option value="webgl2_gpu">WEBGL2 GPU</option><option value="classic_25d">CLASSIC 2.5D</option></select></label>
+            <label class="compact-select"><span>FORMATO</span><select id="aspect"><option value="vertical">9:16</option><option value="square">1:1</option><option value="landscape">16:9</option></select></label>
+            <label class="compact-select"><span>QUALIDADE</span><select id="quality"><option value="balanced">BALANCED</option><option value="performance">PERFORMANCE</option><option value="ultra">ULTRA</option></select></label>
+            <button class="icon-button active" id="hud-toggle-button" title="Mostrar/ocultar Telemetry HUD (H)" aria-label="Telemetry HUD">⊞</button>
+            <button class="icon-button" id="code-toggle-button" title="Mostrar/ocultar Live Python Code (C)" aria-label="Code Sync Drawer">{}</button>
+            <button class="icon-button" id="fullscreen-button" title="Tela cheia (F)" aria-label="Tela cheia">⛶</button>
+          </div>
+        </div>
+
+        <div class="stage-wrap" id="stage-wrap">
+          <canvas id="scene" width="720" height="1280" aria-label="Prévia 3D interativa da composição natalina"></canvas>
+
+          <aside class="telemetry-hud" id="telemetry-hud" aria-label="Telemetria em tempo real">
+            <div class="hud-header"><span id="hud-mode">VOLUMETRIC 3D</span><span id="hud-fps">60 FPS</span></div>
+            <dl class="hud-grid">
+              <dt>POINTS</dt><dd id="hud-points" class="accent">0</dd>
+              <dt>GLYPHS</dt><dd id="hud-glyphs">0</dd>
+              <dt>HALOS</dt><dd id="hud-halos">0</dd>
+              <dt>FRAME</dt><dd id="hud-frame">0000</dd>
+              <dt>WIND</dt><dd id="hud-wind">0.24</dd>
+              <dt>BLOOM</dt><dd id="hud-bloom" class="good">1.05</dd>
+              <dt>SEED</dt><dd id="hud-seed">20261206</dd>
+            </dl>
+          </aside>
+
+          <aside class="code-drawer hidden" id="code-drawer" aria-label="Código Python sincronizado">
+            <div class="code-drawer-head">
+              <span>LIVE PYTHON SYNC · SceneSettings v20.0</span>
+              <div class="code-drawer-actions">
+                <button type="button" class="mini-pill-btn" id="copy-code-button">COPIAR</button>
+                <button type="button" class="mini-pill-btn" id="close-code-button">×</button>
+              </div>
+            </div>
+            <pre><code id="live-code-content"></code></pre>
+          </aside>
+
+          <div class="viewport-quickbar">
+            <button type="button" class="quick-action" id="shake-button" title="Agitar globo de neve (S)">❄ SHAKE SNOWGLOBE</button>
+            <button type="button" class="quick-action" id="disperse-button" title="Explodir ou remontar glifos em 3D">✦ DISPERSE / ASSEMBLE</button>
+            <button type="button" class="quick-action" id="photo-glyph-button" title="Converter foto local em nuvem/medalhão 3D de glifos">◈ PHOTO-TO-GLYPH</button>
+          </div>
+
+          <div class="stage-corner top-left">NGS / 20.0</div><div class="stage-corner top-right" id="resolution-label">720 × 1280</div>
+          <div class="stage-corner bottom-left">3D ORBIT STAGE</div><div class="stage-corner bottom-right" id="timecode">00:00.0</div>
+          <div class="stage-loading" id="loading-indicator">BUILDING 3D SCENE…</div>
+        </div>
+
+        <div class="timeline-panel">
+          <div class="timeline-head"><span>ANIMATION TIMELINE</span><span id="timeline-readout">00.0 / 09.0 SEC</span></div>
+          <input id="timeline" type="range" min="0" max="9" step="0.01" value="0" aria-label="Posição da animação">
+          <div class="timeline-markers"><span>ENVIRONMENT</span><span>3D BOTANICAL GROWTH</span><span>SPIRAL &amp; ORNAMENTS</span><span>360° ORBIT HOLD</span></div>
+          <div class="transport-row">
+            <div class="transport-buttons"><button id="play-button" class="transport-main" aria-label="Pausar">Ⅱ</button><button id="restart-button" class="transport-secondary" title="Reiniciar (R)">↺</button><button id="step-button" class="transport-secondary" title="Avançar quadro">›</button><span class="transport-divider"></span><button id="loop-button" class="loop-button active">↻ LOOP ON</button></div>
+            <label class="speed-control"><span>PLAYBACK</span><select id="speed"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1.0×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2.0×</option></select></label>
+          </div>
+        </div>
+      </div>
+
+      <aside class="inspector">
+        <div class="inspector-head"><div><span class="eyebrow">SCENE INSPECTOR v20</span><h2>Composição 3D</h2></div><button id="reset-button" class="text-button">RESET ↺</button></div>
+        <div class="preset-section"><div class="section-title"><span>16 DIREÇÕES ARTÍSTICAS</span><small>PRESETS</small></div>
+          <div class="preset-grid">
+            <button class="preset-card selected" data-preset="classic"><i class="swatch classic"></i><b>Classic</b><small>Tradicional</small></button>
+            <button class="preset-card" data-preset="aurora"><i class="swatch aurora"></i><b>Aurora</b><small>Etéreo</small></button>
+            <button class="preset-card" data-preset="candy"><i class="swatch candy"></i><b>Candy</b><small>Fantasia</small></button>
+            <button class="preset-card" data-preset="ice"><i class="swatch ice"></i><b>Ice</b><small>Glacial</small></button>
+            <button class="preset-card" data-preset="evergreen"><i class="swatch evergreen"></i><b>Evergreen</b><small>Botânico</small></button>
+            <button class="preset-card" data-preset="cinematic"><i class="swatch cinematic"></i><b>Cinematic</b><small>Expandido</small></button>
+            <button class="preset-card" data-preset="midnight"><i class="swatch midnight"></i><b>Midnight</b><small>Solstício</small></button>
+            <button class="preset-card" data-preset="nordic"><i class="swatch nordic"></i><b>Nordic</b><small>Minimalista</small></button>
+            <button class="preset-card" data-preset="royal"><i class="swatch royal"></i><b>Royal</b><small>Ouro &amp; rubi</small></button>
+            <button class="preset-card" data-preset="ember"><i class="swatch ember"></i><b>Ember</b><small>Âmbar vivo</small></button>
+            <button class="preset-card" data-preset="starlight"><i class="swatch starlight"></i><b>Starlight</b><small>Céu intenso</small></button>
+            <button class="preset-card" data-preset="winter_market"><i class="swatch winter-market"></i><b>Winter Market</b><small>Vila natalina</small></button>
+            <button class="preset-card" data-preset="codedreams"><i class="swatch codedreams"></i><b>CodeDreams</b><small>48k 3D Glyphs</small></button>
+            <button class="preset-card" data-preset="ascii_pure"><i class="swatch ascii-pure"></i><b>ASCII Pure</b><small>Monospace</small></button>
+            <button class="preset-card" data-preset="studio_hdri"><i class="swatch studio-hdri"></i><b>Studio HDRI</b><small>4K EXR Light</small></button>
+            <button class="preset-card" data-preset="crystal_fractal"><i class="swatch crystal-fractal"></i><b>Crystal Koch</b><small>Fractal Snow</small></button>
+          </div>
+        </div>
+        <div class="inspector-tabs" role="tablist"><button class="tab active" data-tab="tree">ÁRVORE</button><button class="tab" data-tab="scene">CÂMERA &amp; FX</button><button class="tab" data-tab="motion">MOTION</button><button class="tab" data-tab="type">TEXTO &amp; FOTO</button></div>
+
+        <section class="tab-panel active" data-panel="tree">
+          <div class="control-block"><div class="section-title"><span>ARQUITETURA BOTÂNICA</span><small>01 / FORM</small></div>
+            <label class="field-label" for="palette-select">Paleta cromática</label>
+            <select class="full-select" id="palette-select">
+              <option value="classic">Classic — Ouro, rubi e pinho</option>
+              <option value="aurora">Aurora — Turquesa polar</option>
+              <option value="candy">Candy — Magenta e âmbar</option>
+              <option value="ice">Ice — Azul safira glacial</option>
+              <option value="evergreen">Evergreen — Floresta nórdica</option>
+              <option value="codedreams">CodeDreams — Esmeralda &amp; ouro vivo</option>
+              <option value="studio">Studio — Estúdio fotográfico quente</option>
+              <option value="crystal">Crystal — Gelo prismático</option>
+            </select>
+            <label class="field-label" for="tree-shape">Silhueta da árvore</label><select class="full-select" id="tree-shape"><option value="full">Full — copa volumosa</option><option value="classic">Classic — tradicional</option><option value="layered">Layered — patamares botânicos</option><option value="slim">Slim — esguia alpina</option></select>
+            <div class="range-row"><label for="density">Densidade de glifos</label><output id="density-value">100%</output></div><input id="density" type="range" min="30" max="220" value="100">
+            <div class="range-row"><label for="tiers">Camadas de galhos</label><output id="tiers-value">9</output></div><input id="tiers" type="range" min="4" max="18" value="9">
+            <div class="range-row"><label for="tree-width">Raio da copa (m)</label><output id="tree-width-value">1.72</output></div><input id="tree-width" type="range" min="90" max="260" value="172">
+            <div class="range-row"><label for="snow-accumulation">Acúmulo de neve na copa</label><output id="snow-accumulation-value">32%</output></div><input id="snow-accumulation" type="range" min="0" max="100" value="32">
+          </div>
+          <div class="control-block"><div class="section-title"><span>ORNAMENTOS &amp; LUZ</span><small>02 / DETAIL</small></div>
+            <div class="range-row"><label for="ornaments">Esferas de microglifos</label><output id="ornaments-value">54</output></div><input id="ornaments" type="range" min="0" max="180" value="54">
+            <div class="range-row"><label for="lights">Lâmpadas em espiral</label><output id="lights-value">280</output></div><input id="lights" type="range" min="0" max="800" value="280">
+            <div class="range-row"><label for="glow">Intensidade dos halos</label><output id="glow-value">105%</output></div><input id="glow" type="range" min="0" max="220" value="105">
+          </div>
+          <div class="toggle-stack">
+            <label class="switch-row"><span><b>Guirlanda com drape</b><small>Catenária dourada e faíscas</small></span><input id="garland-toggle" type="checkbox" checked><i></i></label>
+            <label class="switch-row"><span><b>Neve sobre os galhos</b><small>Agulhas cristalizadas nas pontas</small></span><input id="tree-snow-toggle" type="checkbox" checked><i></i></label>
+            <label class="switch-row"><span><b>Presentes 3D sob a copa</b><small>Caixas rotacionadas com fitas</small></span><input id="gifts-toggle" type="checkbox" checked><i></i></label>
+            <label class="switch-row"><span><b>Boneco de neve 3D</b><small>Escultura esférica de glifos</small></span><input id="snowman-toggle" type="checkbox"><i></i></label>
+          </div>
+        </section>
+
+        <section class="tab-panel" data-panel="scene">
+          <div class="control-block"><div class="section-title"><span>CÂMERA 3D &amp; LENTE</span><small>03 / CAMERA</small></div>
+            <div class="range-row"><label for="yaw">Yaw (órbita horizontal)</label><output id="yaw-value">−3°</output></div><input id="yaw" type="range" min="-180" max="180" value="-3">
+            <div class="range-row"><label for="pitch">Pitch (inclinação vertical)</label><output id="pitch-value">5°</output></div><input id="pitch" type="range" min="-28" max="37" value="5">
+            <div class="range-row"><label for="orbit-speed">Rotação contínua 360°</label><output id="orbit-speed-value">0.20 rad/s</output></div><input id="orbit-speed" type="range" min="-120" max="120" value="20">
+            <div class="range-row"><label for="zoom">Zoom óptico</label><output id="zoom-value">100%</output></div><input id="zoom" type="range" min="72" max="145" value="100">
+            <div class="range-row"><label for="bloom">Post-Processing Bloom</label><output id="bloom-value">105%</output></div><input id="bloom" type="range" min="0" max="220" value="105">
+            <div class="range-row"><label for="dof">Depth of Field (Bokeh)</label><output id="dof-value">16%</output></div><input id="dof" type="range" min="0" max="100" value="16">
+          </div>
+          <div class="control-block"><div class="section-title"><span>ATMOSFERA &amp; FRACTAIS</span><small>04 / WORLD</small></div>
+            <div class="range-row"><label for="snow">Partículas de neve</label><output id="snow-value">230</output></div><input id="snow" type="range" min="0" max="1200" value="230">
+            <div class="range-row"><label for="crystals">Cristais fractais de Koch</label><output id="crystals-value">18</output></div><input id="crystals" type="range" min="0" max="96" value="18">
+            <div class="range-row"><label for="wind">Vento &amp; turbulência</label><output id="wind-value">24%</output></div><input id="wind" type="range" min="0" max="160" value="24">
+            <div class="range-row"><label for="forest">Pinheiros no horizonte</label><output id="forest-value">46</output></div><input id="forest" type="range" min="0" max="120" value="46">
+          </div>
+          <div class="toggle-stack">
+            <label class="switch-row"><span><b>Cristais de Koch 3D</b><small>Flocos fractais geométricos</small></span><input id="crystals-toggle" type="checkbox" checked><i></i></label>
+            <label class="switch-row"><span><b>Iluminação Studio HDRI</b><small>Ambiente fotográfico quente</small></span><input id="hdri-toggle" type="checkbox"><i></i></label>
+            <label class="switch-row"><span><b>Lua e halo</b><small>Luz fria celestial</small></span><input id="moon-toggle" type="checkbox" checked><i></i></label>
+            <label class="switch-row"><span><b>Aurora boreal</b><small>Cortinas luminosas no céu</small></span><input id="aurora-toggle" type="checkbox" checked><i></i></label>
+            <label class="switch-row"><span><b>Floresta distante</b><small>Silhueta alpina em camadas</small></span><input id="forest-toggle" type="checkbox" checked><i></i></label>
+            <label class="switch-row"><span><b>Cabana iluminada</b><small>Refúgio aquecido no horizonte</small></span><input id="cabin-toggle" type="checkbox" checked><i></i></label>
+            <label class="switch-row"><span><b>Trenó no céu</b><small>Passagem sutil ao fundo</small></span><input id="sleigh-toggle" type="checkbox"><i></i></label>
+          </div>
+        </section>
+
+        <section class="tab-panel" data-panel="motion">
+          <div class="control-block"><div class="section-title"><span>TIMING &amp; MORPH 3D</span><small>05 / MOTION</small></div>
+            <div class="range-row"><label for="reveal">Tempo de revelação</label><output id="reveal-value">4.1 s</output></div><input id="reveal" type="range" min="10" max="150" value="41">
+            <div class="range-row"><label for="duration">Duração do ciclo</label><output id="duration-value">9.0 s</output></div><input id="duration" type="range" min="4" max="28" value="9">
+            <div class="range-row"><label for="speed2">Velocidade de reprodução</label><output id="speed2-value">1.0×</output></div><input id="speed2" type="range" min="25" max="200" value="100">
+            <div class="range-row"><label for="disperse">Disperse / Assemble 3D</label><output id="disperse-value">0%</output></div><input id="disperse" type="range" min="0" max="100" value="0">
+            <label class="field-label" for="seed-input">Semente determinística (Seed)</label>
+            <input class="text-input" id="seed-input" type="number" step="1" value="20261206">
+          </div>
+          <div class="toggle-stack">
+            <label class="switch-row"><span><b>Queda de neve ativa</b><small>Partículas contínuas em 3D</small></span><input id="snow-toggle" type="checkbox" checked><i></i></label>
+            <label class="switch-row"><span><b>Pulsação cintilante</b><small>Respiração harmônica das luzes</small></span><input id="pulse-toggle" type="checkbox" checked><i></i></label>
+            <label class="switch-row"><span><b>Seamless Loop</b><small>Ciclo contínuo perfeito</small></span><input id="loop-toggle" type="checkbox" checked><i></i></label>
+          </div>
+        </section>
+
+        <section class="tab-panel" data-panel="type">
+          <div class="control-block"><div class="section-title"><span>ASSINATURA EDITORIAL</span><small>06 / MESSAGE</small></div>
+            <label class="field-label" for="title-text">Título principal</label><input class="text-input" id="title-text" maxlength="64" value="MERRY CHRISTMAS">
+            <label class="field-label" for="subtitle-text">Linha secundária</label><input class="text-input" id="subtitle-text" maxlength="64" value="A WINTER GLYPH EXPERIENCE">
+            <div class="range-row"><label for="title-size">Escala tipográfica</label><output id="title-size-value">100%</output></div><input id="title-size" type="range" min="70" max="140" value="100">
+            <label class="switch-row"><span><b>Exibir assinatura</b><small>Cartão tipográfico final</small></span><input id="title-toggle" type="checkbox" checked><i></i></label>
+          </div>
+          <div class="control-block"><div class="section-title"><span>PHOTO-TO-GLYPH 3D</span><small>07 / CUSTOM</small></div>
+            <p class="field-label">Transforme qualquer imagem ou retrato local em um medalhão holográfico 3D de glifos integrado à órbita da árvore (100% offline).</p>
+            <div class="photo-bar">
+              <button type="button" class="secondary-action" id="upload-photo-button">↑ ESCOLHER IMAGEM</button>
+              <button type="button" class="secondary-action" id="clear-photo-button">✕ LIMPAR</button>
+            </div>
+            <input id="photo-file" type="file" accept="image/*" hidden>
+          </div>
+        </section>
+
+        <div class="inspector-footer">
+          <button class="secondary-action" id="save-config">↓ SALVAR JSON v20</button>
+          <button class="secondary-action" id="load-config">↑ CARREGAR JSON</button>
+          <input id="config-file" type="file" accept="application/json,.json" hidden>
+        </div>
+      </aside>
+    </section>
+
+    <section class="export-section" id="workflow">
+      <div class="section-heading"><div><span class="eyebrow">DELIVERY / PYTHON &amp; BROWSER PIPELINE</span><h2>Do viewport 3D ao master 4K e Blender.</h2></div><p>Re-renderize quadros reais em 1080p ou 4K UHD sem upscaling borrado, grave WebM ou acione diretamente o servidor local Python para GLB, PLY e PNG Master.</p></div>
+      <div class="export-grid">
+        <article class="export-card"><div class="export-icon">▧</div><div class="export-info"><b>Pôster PNG Real (HD / 4K)</b><p>Re-renderização offscreen dedicada em 1080×1920 ou 2160×3840 4K UHD.</p><div class="export-actions"><button id="export-png" class="action-link">PNG 1080P <span>↗</span></button><button id="export-png-4k" class="action-link">PNG 4K UHD <span>↗</span></button></div></div></article>
+        <article class="export-card"><div class="export-icon">✦</div><div class="export-info"><b>Master 4K (Ponte Python)</b><p>Renderiza pelo motor Pillow/NumPy via API local (com fallback 4K no navegador).</p><button id="api-poster-button" class="action-link">RENDERIZAR MASTER 4K <span>↗</span></button><small id="api-poster-status">PRONTO</small></div></article>
+        <article class="export-card"><div class="export-icon">◉</div><div class="export-info"><b>Captura de Vídeo WebM</b><p>Gravação em tempo real a 30 FPS com alto bitrate direto do canvas ativo.</p><button id="record-button" class="action-link">INICIAR GRAVAÇÃO <span>↗</span></button><small id="record-status">AGUARDANDO</small></div></article>
+        <article class="export-card"><div class="export-icon">⬡</div><div class="export-info"><b>Cena 3D PBR (.GLB)</b><p>Malhas trianguladas, materiais PBR, câmera e luzes compatíveis com Blender.</p><div class="export-actions"><button id="api-glb-button" class="action-link">BAIXAR .GLB <span>↗</span></button><a class="action-link" href="../docs/user/GUIA_DE_RENDER.md#exportacao-3d-glb-e-gltf">GUIA <span>↗</span></a></div></div></article>
+        <article class="export-card"><div class="export-icon">◇</div><div class="export-info"><b>Nuvem de Pontos (.PLY)</b><p>Exporta todos os glifos 3D coloridos, galhos e espiral para softwares DCC.</p><div class="export-actions"><button id="api-ply-button" class="action-link">BAIXAR .PLY <span>↗</span></button><a class="action-link" href="../docs/user/GUIA_DE_RENDER.md#nuvem-de-pontos-ply">GUIA <span>↗</span></a></div></div></article>
+      </div>
+    </section>
+
+    <section class="feature-strip" id="about"><div><span class="eyebrow">ENGINEERED FOR ART &amp; CODE</span><h2>Três motores.<br><em>Um único DNA procedural.</em></h2></div><div class="feature-list"><article><span>01</span><div><b>Volumetric 3D &amp; WebGL2 GPU</b><p>Arquitetura botânica em Float32Array com atlas pré-rasterizado e billboards instanciados em GPU com framebuffer Bloom.</p></div></article><article><span>02</span><div><b>Telemetria &amp; Live Code Sync</b><p>HUD técnico em tempo real e geração viva de código Python SceneSettings v20.0 sincronizado com a timeline.</p></div></article><article><span>03</span><div><b>100% Offline-First &amp; Determinístico</b><p>Zero CDNs externas, migração automática de presets v10/v20 e paridade entre navegador, CLI, FFmpeg e Blender.</p></div></article></div></section>
+  </main>
+  <footer><div class="footer-brand">✳ <b>NATAL GLYPH STUDIO</b> <span>v20.0.0</span></div><div>VOLUMETRIC 3D &amp; WEBGL2 PROCEDURAL SUITE · 2026</div><div>MADE FOR THE MAGIC OF WINTER ✦</div></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="help-dialog"><div class="dialog-head"><b>ATALHOS &amp; CONTROLES 3D (v20.0)</b><button id="close-help" class="icon-button">×</button></div><p><b>Mouse / Toque no Viewport:</b> Arraste para orbitar em 3D (Yaw &amp; Pitch) e use o scroll para Zoom.</p><p><kbd>Space</kbd> Pausar / continuar animação</p><p><kbd>R</kbd> Reiniciar timeline</p><p><kbd>H</kbd> Alternar Telemetry HUD</p><p><kbd>C</kbd> Alternar Live Python Code Drawer</p><p><kbd>S</kbd> Shake Snowglobe (impulso de neve)</p><p><kbd>F</kbd> Tela cheia</p><p><kbd>←</kbd> <kbd>→</kbd> Avançar / voltar 0,1 s</p></dialog>
+<script type="module" src="js/app.js"></script>
+</body></html>
